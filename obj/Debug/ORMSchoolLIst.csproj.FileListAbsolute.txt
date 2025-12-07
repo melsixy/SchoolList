@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\ORMSchoolLIst.exe.config
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\ORMSchoolLIst.exe
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\ORMSchoolLIst.pdb
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\EntityFramework.dll
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\EntityFramework.xml
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.Properties.Resources.resources
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoo.E36A5186.Up2Date
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.exe
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.pdb
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.exe.config
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.Migrations.InitialCreate.resources
+C:\Users\User\Desktop\ORMSchoolList\ORMSchoolLIst\obj\Debug\ORMSchoolLIst.Form1.resources
